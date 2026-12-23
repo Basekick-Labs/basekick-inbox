@@ -66,3 +66,6 @@ These keep the open demo tidy:
 - Person messages up to 2000 chars; webhook bodies up to 8 KiB.
 - Items retained 90 days; the `pulse` task deletes older rows.
 - At most 1000 open SSE streams.
+## License
+
+The code is MIT-licensed: see [LICENSE](LICENSE). Bundled data, fonts and models keep their own licences, which ship next to them.
